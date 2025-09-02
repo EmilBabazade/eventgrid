@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "eventgrid", "eventgrid.csproj", "{659DF9F7-9D05-591F-0E15-0166881087E7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{659DF9F7-9D05-591F-0E15-0166881087E7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{659DF9F7-9D05-591F-0E15-0166881087E7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{659DF9F7-9D05-591F-0E15-0166881087E7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{659DF9F7-9D05-591F-0E15-0166881087E7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {60BA6879-5F33-414B-A6CB-A2C0A3D7050C}
+	EndGlobalSection
+EndGlobal

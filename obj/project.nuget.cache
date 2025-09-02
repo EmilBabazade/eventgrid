@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "jwQHy9t74Pk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\emba\\azureProjs\\eventgrid\\eventgrid.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\emba\\.nuget\\packages\\azure.core\\1.46.2\\azure.core.1.46.2.nupkg.sha512",
+    "C:\\Users\\emba\\.nuget\\packages\\azure.messaging.eventgrid\\5.0.0\\azure.messaging.eventgrid.5.0.0.nupkg.sha512",
+    "C:\\Users\\emba\\.nuget\\packages\\azure.messaging.eventgrid.systemevents\\1.0.0\\azure.messaging.eventgrid.systemevents.1.0.0.nupkg.sha512",
+    "C:\\Users\\emba\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\8.0.0\\microsoft.bcl.asyncinterfaces.8.0.0.nupkg.sha512",
+    "C:\\Users\\emba\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\emba\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.3\\microsoft.extensions.logging.abstractions.8.0.3.nupkg.sha512",
+    "C:\\Users\\emba\\.nuget\\packages\\system.clientmodel\\1.4.2\\system.clientmodel.1.4.2.nupkg.sha512",
+    "C:\\Users\\emba\\.nuget\\packages\\system.memory.data\\6.0.1\\system.memory.data.6.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
